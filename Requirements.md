@@ -10,7 +10,7 @@
 
 # Usability
 
-* GUI - Matrix visualization, answer "dot"
+* GUI - Matrix visualization
 * Should be usable by someone familiar with the game
 * No instructions included
 
