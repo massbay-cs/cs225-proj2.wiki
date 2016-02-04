@@ -7,10 +7,12 @@
 
 # Current UML
 
+Click to view full-size image.
+
 [![UML](https://raw.githubusercontent.com/massbay-cs/cs225-proj2/master/UML.png)](https://raw.githubusercontent.com/massbay-cs/cs225-proj2/master/UML.png)
 
 # To-do
 
-[ ] Should we use Cell class instead of separate arrays?
-[ ] Should the State enum provide methods to aid checking of state or correctness?
-[ ] Should Game be split into two classes: one for entry point (main), another for GUI?
+* Should we use Cell class instead of separate arrays?
+* Should the State enum provide methods to aid checking of state or correctness?
+* Should Game be split into two classes: one for entry point (main), another for GUI?
